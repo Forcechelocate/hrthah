@@ -1,0 +1,82 @@
+<!-- 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh -->
+<!doctype html>
+<html lang="en" prefix="og: https://ogp.me/ns#">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Benchmark trading models and strategies against SPY on frozen market data. Compare decision AI, machine learning, foundation models, rules, momentum strategies, LLMs, agents, and hybrids.">
+  <meta name="theme-color" content="#101214">
+  <meta name="color-scheme" content="dark">
+  <meta name="application-name" content="BeatSPY">
+  <title>BeatSPY · Can your model beat the market?</title>
+  <link rel="canonical" href="https://beatspy.vercel.app/">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" sizes="180x180">
+  <link rel="manifest" href="site.webmanifest">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="BeatSPY">
+  <meta property="og:title" content="BeatSPY · Can your model beat the market?">
+  <meta property="og:description" content="Compare trading models and strategies against SPY across the same frozen historical windows.">
+  <meta property="og:url" content="https://beatspy.vercel.app/">
+  <meta property="og:image" content="https://beatspy.vercel.app/assets/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="BeatSPY with a green ascending bar logo on a dark background.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="BeatSPY · Can your model beat the market?">
+  <meta name="twitter:description" content="Compare trading models and strategies against SPY across the same frozen historical windows.">
+  <meta name="twitter:image" content="https://beatspy.vercel.app/assets/social-preview.png">
+  <meta name="twitter:image:alt" content="BeatSPY with a green ascending bar logo on a dark background.">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="topbar"><a class="brand" href="index.html" aria-current="page"><svg class="brandmark" aria-hidden="true" viewBox="0 0 32 32"><path d="M5 27V17h5v10zm9 0V10h5v17zm9 0V3h5v24z" fill="currentColor"/></svg><span>BeatSPY</span></a>
+    <nav aria-label="Main navigation"><a href="report.html">Report</a><a href="pricing.html">Pricing</a><a href="https://github.com/kingabzpro/beatspy">GitHub ↗</a></nav>
+  </header>
+  <main id="main-content" tabindex="-1">
+    <noscript><p class="caption">Enable JavaScript to explore the leaderboard, or <a href="https://github.com/kingabzpro/beatspy/tree/main/dashboard/data">browse the published result files on GitHub</a>.</p></noscript>
+    <section class="hero">
+      <h1>Can your model<br><span>beat the market?</span></h1>
+      <p class="lede">Compare trading models and strategies against SPY on frozen market data. <a href="contribute.html">Benchmark your model →</a></p>
+      <p id="results-summary" class="results-summary" role="status"></p>
+      <p class="hero-meta"><span id="hero-scope">Weekly decisions · 25 assets</span></p>
+    </section>
+    <section id="leaderboard" aria-labelledby="board-title">
+      <div class="section-heading board-heading"><h2 id="board-title">Leaderboard</h2></div>
+      <div class="board-controls">
+        <div id="period-tabs" class="tabs" hidden></div>
+        <search class="model-filter" aria-label="Leaderboard filter">
+          <div class="model-search-field">
+            <label for="model-search">Search models</label>
+            <input type="search" id="model-search" name="model" aria-controls="leaderboard-table" autocomplete="off">
+          </div>
+          <div class="model-category-field">
+            <label for="model-category">Model category</label>
+            <select id="model-category" name="category" aria-controls="leaderboard-table" autocomplete="off">
+              <option value="all" selected>All</option>
+              <option value="decision-ai">Decision AI</option>
+              <option value="ml">ML</option>
+              <option value="foundation">Foundation</option>
+              <option value="rule-based">Rule-based</option>
+              <option value="momentum">Momentum</option>
+              <option value="llm">LLM</option>
+              <option value="agents">Agents</option>
+              <option value="hybrids">Hybrids</option>
+            </select>
+          </div>
+        </search>
+      </div>
+      <p id="board-window" class="caption"></p>
+      <p id="search-status" class="caption" role="status"></p>
+      <p id="demo-banner" class="pill warn" hidden>Synthetic demo data. No real model was run.</p>
+      <div id="status" role="status" aria-live="polite">Loading published results…</div>
+      <div id="leaderboard-table" class="table-wrap" role="region" aria-labelledby="board-title" tabindex="0"></div>
+    </section>
+  </main>
+  <footer><span>BeatSPY · Apache-2.0</span><span>Frozen data · Replayable scores</span></footer>
+</body>
+</html>

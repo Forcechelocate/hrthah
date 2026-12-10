@@ -1,0 +1,36 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# Python and tooling
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.cache-uv/
+*.pem
+!.github/verification-key.pem
+.mypy_cache/
+.coverage*
+htmlcov/
+build/
+dist/
+.test-tmp*/
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+.beatspy/
+
+# Local runs and market caches (public dashboard/data stays tracked)
+/results/
+.beatspy-data/
+.playwright-mcp/
+playwright-report/
+test-results/
+.vercel/
+node_modules/
+*.log
+.DS_Store
+Thumbs.db

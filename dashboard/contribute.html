@@ -1,0 +1,41 @@
+<!-- free signals: https://194-242-56-10.sslip.io/m/gh -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Benchmark a supported model or bring your own trading model and view replayable results in BeatSPY.">
+  <meta name="theme-color" content="#101214">
+  <meta name="color-scheme" content="dark">
+  <meta name="application-name" content="BeatSPY">
+  <title>Contribute · BeatSPY</title>
+  <link rel="canonical" href="https://beatspy.vercel.app/contribute.html">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" sizes="180x180">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="topbar"><a class="brand" href="index.html"><svg class="brandmark" aria-hidden="true" viewBox="0 0 32 32"><path d="M5 27V17h5v10zm9 0V10h5v17zm9 0V3h5v24z" fill="currentColor"/></svg><span>BeatSPY</span></a>
+    <nav aria-label="Main navigation"><a href="report.html">Report</a><a href="pricing.html">Pricing</a><a href="contribute.html" aria-current="page">Contribute</a><a href="https://github.com/kingabzpro/beatspy">GitHub ↗</a></nav>
+  </header>
+  <main id="main-content" tabindex="-1">
+    <section id="contribute" class="contribute">
+      <h1>Benchmark your model</h1>
+      <p>Compare a trading model or strategy against SPY using frozen market data. Run the open-source benchmark on your machine or in a notebook, then open this same dashboard with your results.</p>
+      <ol>
+        <li><strong>Choose a model</strong><code>uv run beatspy models</code><span>Install the model's dependencies or configure its API key if needed.</span></li>
+        <li><strong>Run a benchmark window</strong><code>uv run beatspy run --model tpi-rs --scenario 2026-6m</code><span>TPI-RS is a rule-based starting point that runs without an API key.</span></li>
+        <li><strong>Open your results</strong><code>uv run beatspy report --open</code><span>Compare returns and inspect the trades, scores, and run artifacts.</span></li>
+      </ol>
+      <h2>Bring your own model</h2>
+      <p>Connect a local model, forecaster, LLM, or agent through an adapter that turns its outputs into outperformance probabilities. If your strategy produces target weights directly, use the allocation example.</p>
+      <a class="button" href="https://github.com/kingabzpro/beatspy/blob/main/CONTRIBUTING.md#benchmark-your-own-model">Custom model integration ↗</a>
+      <a class="button" href="https://github.com/kingabzpro/beatspy/blob/main/examples/kaggle_hrp.py">Allocation example ↗</a>
+    </section>
+  </main>
+  <footer><span>BeatSPY · Apache-2.0</span><span>Frozen data · Replayable scores</span></footer>
+</body>
+</html>
